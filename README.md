@@ -37,7 +37,7 @@ youtube-clone/
 │── ...
 │── README.md
 `
-![YouTube Clone](ss2.png)
+
 ## 🎯 Learning Outcomes
 
 Through this project, I learned:
