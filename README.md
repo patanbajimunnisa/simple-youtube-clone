@@ -1,4 +1,4 @@
-<img width="1920" height="971" alt="image" src="https://github.com/user-attachments/assets/0218c8da-0ff5-4451-99de-5fe40c2cd099" /><img width="1920" height="971" alt="image" src="https://github.com/user-attachments/assets/4c695a23-bfa7-4d72-8293-77931b48caaf" /># 🎥 YouTube Clone
+<img width="1920" height="971" alt="image" src="https://github.com/user-attachments/assets/0218c8da-0ff5-4451-99de-5fe40c2cd099" /># 🎥 YouTube Clone
 
 A responsive YouTube homepage clone built using **HTML5** and **CSS3**. This project recreates the layout and design of YouTube's homepage to practice front-end web development skills.
 
